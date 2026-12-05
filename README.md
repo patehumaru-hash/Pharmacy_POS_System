@@ -1,3 +1,4 @@
+
 # PHARMAPOS – Pharmacy Management and Point of Sale System
 
 ## 1. Project Overview
