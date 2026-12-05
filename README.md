@@ -83,7 +83,7 @@ Additional documentation, database queries, diagrams, screenshots and testing ev
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Pharmacy_POS_System.git
+git clone https://github.com/patehumaru-harsh/Pharmacy_POS_System.git
 ```
 
 ### Step 2: Enter the project directory
