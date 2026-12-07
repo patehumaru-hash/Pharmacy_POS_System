@@ -236,3 +236,4 @@ All four members contribute to the planning, development, testing and completion
 ---
 
 PHARMAPOS integrates Object-Oriented Programming and Database Systems into a single pharmacy management application.
+
